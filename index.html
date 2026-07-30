@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<head>
+
+<title>Student Success</title>
+<link rel="icon" href="quizGraphics_2/Logo_Face.png" type="image/png" sizes="10x10">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+</head>
+ 
+<body onload="PreLoader()" , >
+<script type="text/javascript">
+
+
+////////////////////////////////////////////
+/////////                          /////////
+/////////       INITIALIZE         /////////
+/////////     GLOBAL VARIABLES     /////////
+/////////                          /////////
+////////////////////////////////////////////
+
+window.click = 0;
+window.main = 0;
+window.right = 0;
+
+////////////////////////////////////////////
+/////////                          /////////
+/////////   PRELOADER FUNCTION     /////////
+/////////                          /////////
+////////////////////////////////////////////
+
+function PreLoader(){
+
+window.click = 0;
+window.main = 0;
+window.right = 0;
+
+////////////////////////////////////////////
+/////////                          /////////
+/////////   UPPER NAVIGATION BAR   /////////
+/////////                          /////////
+////////////////////////////////////////////
+
+	var t1=document.getElementById("top_1");
+	t1.style.backgroundColor = '#007370';
+
+	var t2=document.getElementById("top_2");
+	t2.style.backgroundColor = '#007370';
+
+/////////////////////////////////////////////
+///////////                       ///////////
+///////////    MAIN BODY OF APP   ///////////
+///////////                       ///////////
+/////////////////////////////////////////////
+
+var w=document.getElementById("cell_1");
+w.innerHTML = "<img src='quizGraphics_2/Logo.png' style='width:600px; height:600px;' >";
+w.style.backgroundColor = 'white';
+
+/////////////////////////////////////
+///                               ///
+///  DISABLE MULT-CHOICE BUTTONS  ///
+///                               ///
+/////////////////////////////////////
+
+var b=document.getElementById("choice_1");
+b.innerHTML = "";
+b.style.backgroundColor = '#007370';
+b.onclick = function () {;};
+
+var c=document.getElementById("choice_2");
+c.innerHTML = "";
+c.style.backgroundColor = '#007370';
+c.onclick = function () {;};
+
+var d=document.getElementById("choice_3");
+d.innerHTML = "";
+d.style.backgroundColor = '#007370';
+d.onclick = function () {;};
+
+var a=document.getElementById("choice_4");
+a.innerHTML = "";
+a.style.backgroundColor = '#007370';
+a.onclick = function () {;};
+
+a.onmouseenter = function () { ;};
+b.onmouseenter = function () { ;};
+c.onmouseenter = function () { ;};
+d.onmouseenter = function () { ;};
+
+a.onmouseleave = function () {  ;};
+b.onmouseleave = function () {  ;};
+c.onmouseleave = function () {  ;};
+d.onmouseleave = function () {  ;};
+	
+////////////////////////////////
+///////                 ////////
+///////   PAGE THEME    ////////
+///////                 ////////
+////////////////////////////////
+
+	var v=document.getElementById("themeBTN");
+	v.style.height = '100px';
+	v.style.fontSize = '60px';
+	v.style.color = 'white';
+	v.style.fontFamily = 'Arial';
+	v.style.cursor = "pointer";
+	v.innerHTML = "Student Success  &rarr;";
+	v.style.backgroundColor = '#007370';
+	v.onclick = function () {RANDText(); } ;
+
+}
+				
+function RANDText() {
+
+///////////////////////////////////////
+//////                          ///////
+//////   RESET QUESTION PAGE    ///////
+//////                          ///////
+///////////////////////////////////////
+
+var main=document.getElementById("cell_1");
+main.style.backgroundColor = "white";
+
+var b=document.getElementById("choice_1");
+b.innerHTML = "A";
+b.style.backgroundColor = '#009999';
+b.style.color = 'white';
+b.style.fontSize = '3em';
+b.style.fontFamily = 'Arial';
+
+var c=document.getElementById("choice_2");
+c.style.backgroundColor = '#CC66FF';
+c.innerHTML = "B";
+c.style.color = 'white';
+c.style.fontSize = '3em';
+c.style.fontFamily = 'Arial';
+
+var d=document.getElementById("choice_3");
+d.style.backgroundColor = '#3399FF';
+d.innerHTML = "C";
+d.style.color = 'white';
+d.style.fontSize = '3em';
+d.style.fontFamily = 'Arial';
+
+var a=document.getElementById("choice_4");
+a.style.backgroundColor = '#FFC000';
+a.innerHTML = "Q";
+a.style.color = 'black';
+a.style.fontSize = '3em';
+a.style.fontFamily = 'Arial';
+
+		//////////////////////////////
+		////   MOUSE OVER EFFECT  ////
+		//////////////////////////////
+
+function mouseEnter_a() {
+	a.style.backgroundColor = '#a47d00';
+	a.style.cursor = "pointer";
+}
+function mouseEnter_b() {
+	b.style.backgroundColor = '#007370';
+	b.style.cursor = "pointer";
+}
+function mouseEnter_c() {
+	c.style.backgroundColor = '#aa01ff';
+	c.style.cursor = "pointer";
+}
+function mouseEnter_d() {
+	d.style.backgroundColor = '#004f9e';
+	d.style.cursor = "pointer";
+}
+function mouseLeave_a() {
+	a.style.backgroundColor = '#FFC000';
+	a.style.cursor = "default";
+}
+function mouseLeave_b() {
+	b.style.backgroundColor = '#009999';
+	b.style.cursor = "default";
+}
+function mouseLeave_c() {
+	c.style.backgroundColor = '#CC66FF';
+	c.style.cursor = "default";
+}
+function mouseLeave_d() {
+	d.style.backgroundColor = '#3399FF';
+	d.style.cursor = "default";
+}
+a.onmouseenter = function () { mouseEnter_a()  ;};
+b.onmouseenter = function () { mouseEnter_b()  ;};
+c.onmouseenter = function () { mouseEnter_c()  ;};
+d.onmouseenter = function () { mouseEnter_d()  ;};
+
+a.onmouseleave = function () { mouseLeave_a()  ;};
+b.onmouseleave = function () { mouseLeave_b()  ;};
+c.onmouseleave = function () { mouseLeave_c()  ;};
+d.onmouseleave = function () { mouseLeave_d()  ;};
+
+var theme=document.getElementById("themeBTN");
+theme.style.height = '100px';
+theme.style.fontSize = '60px';
+theme.style.color = 'white';
+theme.style.fontFamily = 'Arial';
+theme.style.backgroundColor = '#007370';
+theme.style.cursor = "default";	
+theme.onclick = function () { };
+
+///////////////////////////////////////
+//////                          ///////
+//////     LOAD NEW QUESTION    ///////
+//////                          ///////
+///////////////////////////////////////
+
+if ((window.click == 0) && (window.main == 0)){
+
+	main.innerHTML = "<img src='quizGraphics_2/Q_1.png' style='cursor:default; width:600px; height:600px;' >";
+	theme.innerHTML = "";
+
+
+	a.onclick = function () {window.main = 0;                   main.innerHTML= "<img src='quizGraphics_2/Q_1.png' style='cursor:default; width:600px; height:600px;'/>";};
+	
+	b.onclick = function () {window.main = 1; window.right = 1; main.innerHTML= "<img src='quizGraphics_2/A_1A.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	c.onclick = function () {window.main = 1; window.right = 0; main.innerHTML= "<img src='quizGraphics_2/A_1B.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	d.onclick = function () {window.main = 1; window.right = 0; main.innerHTML= "<img src='quizGraphics_2/A_1C.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+}
+
+
+
+
+else if ((window.click == 2) && (window.main == 2)){
+
+	main.innerHTML = "<img src='quizGraphics_2/Q_2.png' style='cursor:default; width:600px; height:600px;'/>";
+	theme.innerHTML = "";
+
+	a.onclick = function () { window.main = 2;                   main.innerHTML = "<img src='quizGraphics_2/Q_2.png' style='cursor:default; width:600px; height:600px;'/>";};
+	
+	b.onclick = function () { window.main = 3; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_2A.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	c.onclick = function () { window.main = 3; window.right = 1; main.innerHTML = "<img src='quizGraphics_2/A_2B.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	d.onclick = function () { window.main = 3; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_2C.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+}
+
+
+
+
+else if ((window.click == 4) && (window.main == 4)){
+
+	main.innerHTML = "<img src='quizGraphics_2/Q_3.png' style='cursor:default; width:600px; height:600px;' >";
+	theme.innerHTML = "";
+
+	a.onclick = function () { window.main = 4; 		     main.innerHTML = "<img src='quizGraphics_2/Q_3.png' style='cursor:default; width:600px; height:600px;'/>";};
+	
+	b.onclick = function () { window.main = 5; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_3A.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	c.onclick = function () { window.main = 5; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_3B.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	d.onclick = function () { window.main = 5; window.right = 1; main.innerHTML = "<img src='quizGraphics_2/A_3C.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+}
+
+
+
+
+else if ((window.click == 6) && (window.main == 6)){
+
+	main.innerHTML = "<img src='quizGraphics_2/Q_4.png' style='cursor:default; width:600px; height:600px;' >";
+	theme.innerHTML = "";
+
+	a.onclick = function () { window.main = 6; 		     main.innerHTML = "<img src='quizGraphics_2/Q_4.png' style='cursor:default; width:600px; height:600px;'/>";};
+	
+	b.onclick = function () { window.main = 7; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_4A.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	c.onclick = function () { window.main = 7; window.right = 1; main.innerHTML = "<img src='quizGraphics_2/A_4B.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	d.onclick = function () { window.main = 7; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_4C.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+}
+
+
+
+else if ((window.click == 8) && (window.main == 8)){
+
+	main.innerHTML = "<img src='quizGraphics_2/Q_5.png' style='cursor:default; width:600px; height:600px;' >";
+	theme.innerHTML = "";
+
+	a.onclick = function () { window.main = 8; 		     main.innerHTML = "<img src='quizGraphics_2/Q_5.png' style='cursor:default; width:600px; height:600px;'/>";};
+	
+	b.onclick = function () { window.main = 9; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_5A.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	c.onclick = function () { window.main = 9; window.right = 0; main.innerHTML = "<img src='quizGraphics_2/A_5B.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+
+	d.onclick = function () { window.main = 9; window.right = 1; main.innerHTML = "<img src='quizGraphics_2/A_5C.png' style='cursor:pointer; width:600px; height:600px;'/>";};
+}
+	main.onclick = function () { Answer() ;};
+}
+
+//////////////////////////////////////
+/////////                    /////////
+/////////     LOAD ANSWER    /////////
+/////////                    /////////
+//////////////////////////////////////
+
+function Answer(){
+
+	function setAnswerPage(){
+
+		var main=document.getElementById("cell_1");
+		main.style.backgroundColor = 'white';
+		main.style.cursor = "pointer";	
+
+		var a=document.getElementById("choice_1");
+		a.innerHTML = "";
+		a.style.backgroundColor = '#007370';
+		a.onclick = function () {;};
+
+		var b=document.getElementById("choice_2");
+		b.innerHTML = "";
+		b.style.backgroundColor = '#007370';
+		b.onclick = function () {;};
+
+		var c=document.getElementById("choice_3");
+		c.innerHTML = "";
+		c.style.backgroundColor = '#007370';
+		c.onclick = function () {;};
+
+		var d=document.getElementById("choice_4");
+		d.innerHTML = "";
+		d.style.backgroundColor = '#007370';
+		d.onclick = function () {;};
+
+		a.onmouseenter = function () {  ;};
+		b.onmouseenter = function () {  ;};
+		c.onmouseenter = function () {  ;};
+		d.onmouseenter = function () {  ;};
+
+		a.onmouseleave = function () {  ;};
+		b.onmouseleave = function () {  ;};
+		c.onmouseleave = function () {  ;};
+		d.onmouseleave = function () {  ;};
+
+		var theme=document.getElementById("themeBTN");
+		theme.style.height = '100px';
+		theme.style.fontSize = '40px';
+		theme.style.backgroundColor = 'gold';
+		theme.style.color = 'black';
+		theme.style.cursor = "pointer";	
+		}
+
+if (window.main == 1){
+
+window.main = 2;
+window.click = 2;
+
+var main=document.getElementById("cell_1");
+	if (window.right == 1){
+		main.innerHTML = "<img src='quizGraphics_2/answer_1.png' style='width:600px; height:600px;' >";
+	}else{
+		main.innerHTML = "<img src='quizGraphics_2/answer_1W.png' style='width:600px; height:600px;' >";
+	}
+window.right = 0;
+main.onclick = function () { RANDText()  ;};
+
+var theme=document.getElementById("themeBTN");
+theme.innerHTML = "Infographic PDF (download)";
+theme.onclick = function () { bioOpen() ;};
+
+function bioOpen() {
+  	window.open('quizDocs_2/NARRATIVE_ESSAY_infographic.pdf', '_blank');	
+	} 
+
+setAnswerPage();
+	
+}
+else if (window.main == 3){
+
+window.main = 4;
+window.click = 4;
+
+var main=document.getElementById("cell_1");
+
+	if (window.right == 1){
+		main.innerHTML = "<img src='quizGraphics_2/answer_2.png' style='width:600px; height:600px;' >";
+	}else{
+		main.innerHTML = "<img src='quizGraphics_2/answer_2W.png' style='width:600px; height:600px;' >";
+	}
+window.right = 0;
+
+
+main.onclick = function () { RANDText()  ;};
+
+var theme=document.getElementById("themeBTN");
+theme.innerHTML = "Infographic PDF (download)";
+theme.onclick = function () { bioOpen() ;};
+
+function bioOpen() {
+  	window.open('quizDocs_2/PERSUASIVE_ESSAY_infographic.pdf', '_blank');	
+	} 
+setAnswerPage();
+} 
+else if (window.main == 5){
+
+window.main = 6;
+window.click = 6;
+
+var main=document.getElementById("cell_1");
+
+	if (window.right == 1){
+		main.innerHTML = "<img src='quizGraphics_2/answer_3.png' style='width:600px; height:600px;' >";
+	}else{
+		main.innerHTML = "<img src='quizGraphics_2/answer_3W.png' style='width:600px; height:600px;' >";
+	}
+window.right = 0;
+
+
+main.onclick = function () { RANDText()  ;};
+
+var theme=document.getElementById("themeBTN");
+theme.innerHTML = "Infographic PDF (download)";
+theme.onclick = function () { bioOpen() ;};
+
+theme.onclick = function () { bioOpen() ;};
+
+function bioOpen() {
+  window.open('quizDocs_2/REFLECTIVE_ESSAY_infographic.pdf', '_blank');	
+	} 
+setAnswerPage();
+}
+else if (window.main == 7){
+
+window.main = 8;
+window.click = 8;
+
+var main=document.getElementById("cell_1");
+
+	if (window.right == 1){
+		main.innerHTML = "<img src='quizGraphics_2/answer_4.png' style='width:600px; height:600px;' >";
+	}else{
+		main.innerHTML = "<img src='quizGraphics_2/answer_4W.png' style='width:600px; height:600px;' >";
+	}
+window.right = 0;
+
+main.onclick = function () { RANDText()  ;};
+
+var theme=document.getElementById("themeBTN");
+theme.innerHTML = "Infographic PDF (download)";
+theme.onclick = function () { bioOpen() ;};
+
+theme.onclick = function () { bioOpen() ;};
+
+function bioOpen() {
+  window.open('quizDocs_2/LITERATURE_REVIEW_infographic.pdf', '_blank');	
+	} 
+setAnswerPage();
+}
+
+else if (window.main == 9){
+
+window.main = 10;
+window.click = 10;
+
+var main=document.getElementById("cell_1");
+
+	if (window.right == 1){
+		main.innerHTML = "<img src='quizGraphics_2/answer_5.png' style='width:600px; height:600px;' >";
+	}else{
+		main.innerHTML = "<img src='quizGraphics_2/answer_5W.png' style='width:600px; height:600px;' >";
+	}
+window.right = 0;
+main.onclick = function () { PreLoader()  ;};
+
+var theme=document.getElementById("themeBTN");
+theme.innerHTML = "Infographic PDF (download)";
+
+theme.onclick = function () { bioOpen() ;};
+
+function bioOpen() {
+  window.open('quizDocs_2/DISCUSSION_POSTS_infographic.pdf', '_blank');	
+	} 
+setAnswerPage();
+	}
+} 		
+
+
+//////////////////////////////////////////
+////////                         /////////
+////////   FULLSCREEEN REQUEST   /////////
+////////                         /////////
+//////////////////////////////////////////
+
+var elem = document.getElementById("myTable");
+function openFullscreen() {
+  if (elem.requestFullscreen) {
+    elem.requestFullscreen();
+  } else if (elem.mozRequestFullScreen) { /* Firefox */
+    elem.mozRequestFullScreen();
+  } else if (elem.webkitRequestFullscreen) { /* Chrome, Safari & Opera */
+    elem.webkitRequestFullscreen();
+  } else if (elem.msRequestFullscreen) { /* IE/Edge */
+    elem.msRequestFullscreen();
+  }
+}
+	
+</script>
+
+<body>
+
+<!--/////////////////////////////////
+//////////                  ///////// 
+//////////   BACK BUTTON    /////////
+//////////                  ///////// 
+//////////////////////////////////-->
+
+<table style = border-collapse = "collapse" border="0" cellpadding="0" cellspacing ="0" width = "600" cellspacing="0"  id="myTable" div align = "center">
+
+	<tr >
+	<td height="40" width="300" colspan="2" div align = "left"  id="top_1" >
+
+<button id="myButton" style="border:none;background-color:#007370;color:white;font-size:40px; cursor:pointer" >   <img src="quizGraphics_2/Logo_Face.png" style="height:50px; width:50px">   </button></td>
+
+	<script type="text/javascript">
+    			document.getElementById("myButton").onclick = function () 
+			{
+        			location.href = "https://gamboodle.com/";
+    			};
+	</script>
+
+<!--/////////////////////////////////////
+//////////                      ///////// 
+//////////   REFRESH BUTTON     /////////
+//////////                      /////////
+//////////////////////////////////////-->
+
+<td height="40" width="300" colspan="2" div align = "right"  id="top_2" >
+	
+<button id="myButton_2" style="border:none;background-color:#007370;color:white;font-size:40px; cursor:pointer">   &#8634;   </button></td>
+
+<script type="text/javascript">
+    	document.getElementById("myButton_2").onclick = function () 
+	{
+		PreLoader();
+    	};
+</script>
+</tr>
+
+<!--////////////////////////////////////////////
+/////                                      /////
+/////   PLACEHOLDER FOR MAIN BODY OF APP   /////
+/////                                      /////
+/////////////////////////////////////////////-->
+
+<tr >
+	<td height="10" colspan="4"   div align = "center"  bgcolor = "white"   > 		
+</tr>
+	
+<tr>
+	<td colspan="4" div align = "center" id="cell_1" > </td>
+</tr>
+
+<tr >
+  	<td height="10" colspan="4"   div align = "center"  bgcolor = "white"   > 		
+</tr>
+
+<!--//////////////////////////////////////////////////
+///////                                        ///////  
+///////  PLACEHOLDER FOR MULT-CHOICE BUTTONS   ///////
+///////                                        /////// 
+///////////////////////////////////////////////////-->
+
+<tr>
+	<td height="100" width="0"  div align = "center" id="choice_1" bgcolor = "#007370">  </td>
+	<td height="100" width="0"  div align = "center" id="choice_2" bgcolor = "#007370">  </td>
+	<td height="100" width="0"  div align = "center" id="choice_3" bgcolor = "#007370">  </td>
+	<td height="100" width="0"  div align = "center" id="choice_4" bgcolor = "#007370">  </td>	
+</tr>
+
+<tr >
+  	<td height="10" colspan="4"   div align = "center"  bgcolor = "white"   > 	
+</tr>
+
+<!--/////////////////////////////////////////////////////
+//////////                                       ////////
+//////////  PLACEHOLDER FOR THEME / NEXT BUTTON  ////////
+//////////                                       ////////
+//////////////////////////////////////////////////////-->
+
+<tr >
+  	<td height="0"   colspan="4"  bgcolor = "#007370" div align = "center" id="themeBTN" ></td>
+</tr>
+
+<tr >
+  	<td height="10" colspan="4"   div align = "center"  bgcolor = "white"   > 		
+</tr>
+
+<!--/////////////////////////////////////////////
+///////////                         /////////////
+///////////    FOOTER / CREDITS     /////////////
+///////////                         /////////////
+//////////////////////////////////////////////-->
+
+<tr>
+	<td height="30" width="0" colspan="4" div align = "center"  style="color:gray; font-size:30px">  
+		&#169; Gamboodle 2024</td>	
+</tr>
+</table>
+
+</body>
+</html>
